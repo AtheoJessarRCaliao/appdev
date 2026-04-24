@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_bottom_sheet_top_corners"
+    android:backgroundTint="@color/white">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="28dp">
+
+        <View
+            android:layout_width="50dp"
+            android:layout_height="5dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="24dp"
+            android:background="#DDDDDD" />
+
+        <!-- Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="28dp">
+
+            <ImageView
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:src="@drawable/ic_invoice"
+                app:tint="@color/primaryColor"
+                android:layout_marginEnd="14dp" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:text="Invoice Details"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="@color/textColor" />
+
+            <TextView
+                android:id="@+id/tvInvStatusBadge"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="PAID"
+                android:paddingHorizontal="16dp"
+                android:paddingVertical="6dp"
+                android:background="@drawable/bg_status_badge_minimal"
+                android:textColor="@color/primaryColor"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- Invoice Info -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginBottom="20dp">
+
+            <TableRow android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="6dp">
+                <TextView android:layout_width="0dp" android:layout_weight="1" android:text="Invoice Number" android:textColor="@color/textSecondary" android:textSize="15sp" />
+                <TextView android:id="@+id/tvInvNumber" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="#INV-12345" android:textColor="@color/textColor" android:textStyle="bold" android:textSize="15sp" />
+            </TableRow>
+            <TableRow android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="6dp">
+                <TextView android:layout_width="0dp" android:layout_weight="1" android:text="Transaction ID" android:textColor="@color/textSecondary" android:textSize="15sp" />
+                <TextView android:id="@+id/tvInvTransactionId" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="TXN-987654321" android:textColor="@color/textColor" android:textSize="15sp" />
+            </TableRow>
+            <TableRow android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="6dp">
+                <TextView android:layout_width="0dp" android:layout_weight="1" android:text="Date Issued" android:textColor="@color/textSecondary" android:textSize="15sp" />
+                <TextView android:id="@+id/tvInvDateIssued" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Oct 24, 2023" android:textColor="@color/textColor" android:textSize="15sp" />
+            </TableRow>
+            <TableRow android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:layout_width="0dp" android:layout_weight="1" android:text="Due Date" android:textColor="@color/textSecondary" android:textSize="15sp" />
+                <TextView android:id="@+id/tvInvDueDate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Oct 26, 2023" android:textColor="#D32F2F" android:textSize="15sp" />
+            </TableRow>
+        </LinearLayout>
+
+        <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#F0F0F0" android:layout_marginBottom="24dp" />
+
+        <!-- Customer & Property Info -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:baselineAligned="false"
+            android:layout_marginBottom="24dp">
+
+            <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginEnd="10dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="CUSTOMER" android:textColor="@color/textSecondary" android:textSize="13sp" android:textStyle="bold" android:layout_marginBottom="6dp"/>
+                <TextView android:id="@+id/tvInvCustomerName" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="John Doe" android:textColor="@color/textColor" android:textStyle="bold" android:textSize="16sp" />
+                <TextView android:id="@+id/tvInvCustomerEmail" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="john.doe@email.com" android:textColor="@color/textSecondary" android:textSize="14sp" />
+            </LinearLayout>
+
+            <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginStart="10dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="PROPERTY" android:textColor="@color/textSecondary" android:textSize="13sp" android:textStyle="bold" android:layout_marginBottom="6dp"/>
+                <TextView android:id="@+id/tvInvPropertyName" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Sunset Villa 101" android:textColor="@color/textColor" android:textStyle="bold" android:textSize="16sp" />
+                <TextView android:id="@+id/tvInvPropertyAddress" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="123 Beach Rd, Cebu" android:textColor="@color/textSecondary" android:textSize="14sp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#F0F0F0" android:layout_marginBottom="24dp" />
+
+        <!-- Demographics Section -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="DEMOGRAPHICS" android:textColor="@color/textSecondary" android:textSize="13sp" android:textStyle="bold" android:layout_marginBottom="12dp"/>
+        
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="24dp">
+            
+            <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="FEMALE" android:textColor="@color/textSecondary" android:textSize="11sp" android:textStyle="bold" />
+                <TextView android:id="@+id/tvInvFemaleCount" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" android:textColor="@color/textColor" android:textSize="16sp" android:textStyle="bold" />
+            </LinearLayout>
+
+            <View android:layout_width="1dp" android:layout_height="30dp" android:background="#F0F0F0" android:layout_marginHorizontal="12dp" />
+
+            <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="MALE" android:textColor="@color/textSecondary" android:textSize="11sp" android:textStyle="bold" />
+                <TextView android:id="@+id/tvInvMaleCount" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" android:textColor="@color/textColor" android:textSize="16sp" android:textStyle="bold" />
+            </LinearLayout>
+
+            <View android:layout_width="1dp" android:layout_height="30dp" android:background="#F0F0F0" android:layout_marginHorizontal="12dp" />
+
+            <LinearLayout android:layout_width="0dp" android:layout_weight="1.2" android:layout_height="wrap_content" android:orientation="vertical">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="FOREIGNER" android:textColor="@color/textSecondary" android:textSize="11sp" android:textStyle="bold" />
+                <TextView android:id="@+id/tvInvForeignerCount" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" android:textColor="@color/textColor" android:textSize="16sp" android:textStyle="bold" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#F0F0F0" android:layout_marginBottom="24dp" />
+
+        <!-- Summary -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="SUMMARY" android:textColor="@color/textSecondary" android:textSize="13sp" android:textStyle="bold" android:layout_marginBottom="16dp"/>
+        
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginBottom="20dp">
+            
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="10dp">
+                <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical">
+                    <TextView android:id="@+id/tvInvUnitType" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Standard Room" android:textColor="@color/textColor" android:textSize="16sp" android:textStyle="bold" />
+                    <TextView android:id="@+id/tvInvCheckInSum" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Check-in: Oct 24, 2023" android:textColor="@color/textSecondary" android:textSize="14sp" />
+                    <TextView android:id="@+id/tvInvCheckOutSum" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Check-Out: Oct 26, 2023" android:textColor="@color/textSecondary" android:textSize="14sp" />
+                    <TextView android:id="@+id/tvInvNightsSum" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Nights: 2" android:textColor="@color/textSecondary" android:textSize="14sp" />
+                    <TextView android:id="@+id/tvInvCalculation" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="2 nights x ₱2,500.00" android:textColor="@color/textSecondary" android:textSize="14sp" />
+                </LinearLayout>
+                <TextView android:id="@+id/tvInvBaseAmount" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="₱5,000.00" android:textColor="@color/textColor" android:textStyle="bold" android:textSize="16sp" />
+            </LinearLayout>
+
+            <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#F9F9F9" android:layout_marginVertical="10dp" />
+
+            <TableRow android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="6dp">
+                <TextView android:layout_width="0dp" android:layout_weight="1" android:text="Paid Amount" android:textColor="@color/textSecondary" android:textSize="16sp" />
+                <TextView android:id="@+id/tvInvPaidAmount" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="₱2,500.00" android:textColor="#4CAF50" android:textSize="16sp" android:textStyle="bold" />
+            </TableRow>
+
+            <TableRow android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp">
+                <TextView android:layout_width="0dp" android:layout_weight="1" android:text="Total Due" android:textColor="@color/textColor" android:textStyle="bold" android:textSize="18sp" />
+                <TextView android:id="@+id/tvInvTotalDue" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="₱2,500.00" android:textColor="@color/primaryColor" android:textStyle="bold" android:textSize="22sp" />
+            </TableRow>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="32dp">
+            
+            <LinearLayout 
+                android:layout_width="0dp" 
+                android:layout_weight="1" 
+                android:layout_height="wrap_content" 
+                android:orientation="vertical">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="PAYMENT METHOD" android:textColor="@color/textSecondary" android:textSize="12sp" android:textStyle="bold" />
+                <TextView android:id="@+id/tvInvPaymentMethod" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="GCash" android:textColor="@color/textColor" android:textStyle="bold" android:textSize="16sp" />
+            </LinearLayout>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnViewProof"
+                style="@style/Widget.MaterialComponents.Button.TextButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="View Proof"
+                android:textAllCaps="false"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:visibility="gone"
+                android:textColor="@color/primaryColor"
+                app:iconPadding="8dp" />
+        </LinearLayout>
+
+        <!-- Actions -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnDialogConfirm"
+                style="@style/Widget.MaterialComponents.Button.UnelevatedButton"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:text="Confirm Booking"
+                android:textAllCaps="false"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:visibility="gone"
+                android:backgroundTint="@color/secondaryColor"
+                app:cornerRadius="14dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnDownloadPdf"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:layout_marginTop="14dp"
+                android:text="Download PDF Invoice"
+                android:textAllCaps="false"
+                android:textSize="16sp"
+                app:icon="@drawable/ic_invoice"
+                app:iconSize="28dp"
+                app:iconTint="@color/primaryColor"
+                app:cornerRadius="14dp"
+                app:strokeColor="@color/primaryColor"
+                android:textColor="@color/primaryColor" />
+        </LinearLayout>
+
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

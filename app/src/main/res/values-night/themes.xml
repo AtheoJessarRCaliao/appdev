@@ -1,0 +1,28 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme for Owner / Vendor (Dark Mode) -->
+    <style name="Base.Theme.Unit_Owner" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Primary branding colors. -->
+        <item name="colorPrimary">@color/primaryColor</item>
+        <item name="colorPrimaryVariant">@color/secondaryColor</item>
+        <item name="colorOnPrimary">@color/white</item>
+        
+        <!-- Secondary branding colors. -->
+        <item name="colorSecondary">@color/secondaryColor</item>
+        <item name="colorSecondaryVariant">@color/primaryColor</item>
+        <item name="colorOnSecondary">@color/white</item>
+
+        <!-- Accent/Container colors - in dark mode we might want to adjust these, 
+             but for now keeping consistency with your requested professional theme -->
+        <item name="colorSurface">#1C241B</item>
+        <item name="colorOnSurface">@color/backgroundColor</item>
+        <item name="colorError">#CF6679</item>
+        
+        <!-- Modern Immersive Status Bar -->
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">false</item>
+        <item name="android:windowTranslucentStatus">false</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        
+        <item name="android:windowBackground">#121212</item>
+    </style>
+</resources>

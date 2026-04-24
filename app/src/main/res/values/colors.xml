@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Owner / Vendor Theme -->
+    <color name="primaryColor">#2F5E29</color>
+    <color name="secondaryColor">#3C7B34</color>
+    <color name="accentColor">#DCEFD8</color>
+    <color name="backgroundColor">#F4F8F3</color>
+    <color name="textColor">#1C241B</color>
+
+    <!-- UI Semantic Colors -->
+    <color name="declineColor">#D32F2F</color>
+    <color name="declineSurface">#FFEBEE</color>
+
+    <!-- Legacy / Utility Colors -->
+    <color name="investorNavy">#2F5E29</color> <!-- Mapped to Primary -->
+    <color name="investorGreen">#3C7B34</color> <!-- Mapped to Secondary -->
+    <color name="investorWhite">#F4F8F3</color> <!-- Mapped to Background -->
+    <color name="chartGrey">#DCEFD8</color> <!-- Mapped to Accent -->
+    <color name="textPrimary">#1C241B</color> <!-- Mapped to Text -->
+    <color name="textSecondary">#718096</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

@@ -1,0 +1,63 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme for Owner / Vendor -->
+    <style name="Base.Theme.Unit_Owner" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Primary branding colors. -->
+        <item name="colorPrimary">@color/primaryColor</item>
+        <item name="colorPrimaryVariant">@color/secondaryColor</item>
+        <item name="colorOnPrimary">@color/white</item>
+        
+        <!-- Secondary branding colors. -->
+        <item name="colorSecondary">@color/secondaryColor</item>
+        <item name="colorSecondaryVariant">@color/primaryColor</item>
+        <item name="colorOnSecondary">@color/white</item>
+
+        <!-- Accent/Container colors -->
+        <item name="colorSurface">@color/backgroundColor</item>
+        <item name="colorOnSurface">@color/textColor</item>
+        <item name="colorError">#B00020</item>
+        
+        <!-- Modern Immersive Status Bar -->
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">true</item>
+        <item name="android:windowTranslucentStatus">false</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        
+        <item name="android:windowBackground">@color/backgroundColor</item>
+
+        <!-- Global Chip Style -->
+        <item name="chipStyle">@style/Widget.MaterialComponents.Chip.Filter</item>
+    </style>
+
+    <style name="Theme.Unit_Owner" parent="Base.Theme.Unit_Owner" />
+
+    <style name="BottomSheetDialogTheme" parent="Theme.Design.Light.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/BottomSheetStyle</item>
+    </style>
+
+    <style name="BottomSheetStyle" parent="Widget.Design.BottomSheet.Modal">
+        <item name="android:background">@android:color/transparent</item>
+    </style>
+
+    <!-- Enhanced Chip Style -->
+    <style name="CustomChipStyle" parent="Widget.MaterialComponents.Chip.Filter">
+        <item name="chipBackgroundColor">@color/bg_chip_state</item>
+        <item name="android:textColor">@color/text_chip_state</item>
+        <item name="chipStrokeColor">@color/primaryColor</item>
+        <item name="chipStrokeWidth">1dp</item>
+        <item name="chipIconTint">@color/primaryColor</item>
+        <item name="chipCornerRadius">12dp</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="rippleColor">@color/accentColor</item>
+    </style>
+
+    <!-- Shape Appearance Overlays -->
+    <style name="ShapeAppearanceOverlay.App.CornerSize8" parent="">
+        <item name="cornerSize">8dp</item>
+    </style>
+
+    <style name="ShapeAppearanceOverlay.App.CornerSize16" parent="">
+        <item name="cornerSize">16dp</item>
+    </style>
+
+</resources>

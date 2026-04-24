@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Impa-Stay</string>
+    <string name="default_web_client_id">735686220928-6g6prpmk8gk2dncuovggheni26016k4i.apps.googleusercontent.com</string>
+    <!-- Paste your Google API Key below -->
+    <string name="google_maps_key">AIzaSyCUKRWpTxmGOnPldZL7Jold_oH6vBcEDgc</string>
+
+    <!-- Delete Dialog -->
+    <string name="delete_permanently">Delete Permanently?</string>
+    <string name="delete_warning_message">This action will remove the reservation record from all history and cannot be undone. Do you wish to proceed?</string>
+    <string name="confirm_delete">Delete Record</string>
+    <string name="keep_record">Keep Record</string>
+</resources>
