@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "735686220928",
+    "project_id": "impastay-e9212",
+    "storage_bucket": "impastay-e9212.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:735686220928:android:4a5234617d187f4b021a65",
+        "android_client_info": {
+          "package_name": "impastay.com"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "735686220928-0g6t1ks8imedhf04cpbk790grgrg32gg.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "impastay.com",
+            "certificate_hash": "3f9c1b994e2966ef91ea19d7173d78310451e8f4"
+          }
+        },
+        {
+          "client_id": "735686220928-6g6prpmk8gk2dncuovggheni26016k4i.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB750EERiU8X9Gr3mfK0oVJ_8sagYq0Djc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "735686220928-6g6prpmk8gk2dncuovggheni26016k4i.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

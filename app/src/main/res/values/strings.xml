@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Impa-Stay</string>
+    <string name="default_web_client_id">735686220928-6g6prpmk8gk2dncuovggheni26016k4i.apps.googleusercontent.com</string>
+    <string name="google_maps_key">AIzaSyCUKRWpTxmGOnPldZL7Jold_oH6vBcEDgc</string>
+</resources>

@@ -1,0 +1,70 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Tenant" parent="Theme.Material3.Light.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:statusBarColor">@color/background</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">true</item>
+        <item name="android:textColorPrimary">@color/text_color</item>
+
+        <!-- Apply Google-style Calendar Theme -->
+        <item name="materialCalendarTheme">@style/GoogleCalendarTheme</item>
+    </style>
+
+    <style name="Theme.Tenant" parent="Base.Theme.Tenant" />
+
+    <!-- Google Calendar style implementation using correct Material 3 names -->
+    <style name="GoogleCalendarTheme" parent="ThemeOverlay.Material3.MaterialCalendar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSurface">@color/white</item>
+        <item name="colorOnSurface">@color/text_color</item>
+        <item name="colorSecondary">@color/primary</item>
+        <item name="colorOnSecondary">@color/white</item>
+        
+        <!-- Refine Widget Style with correct Material 3 naming -->
+        <item name="materialCalendarStyle">@style/GoogleCalendarWidgetStyle</item>
+        
+        <!-- Shape branding -->
+        <item name="shapeAppearanceSmallComponent">@style/ShapeAppearance.App.SmallComponent</item>
+        <item name="shapeAppearanceMediumComponent">@style/ShapeAppearance.App.MediumComponent</item>
+    </style>
+
+    <style name="GoogleCalendarWidgetStyle" parent="Widget.Material3.MaterialCalendar">
+        <item name="dayStyle">@style/GoogleCalendarDayStyle</item>
+        <item name="daySelectedStyle">@style/GoogleCalendarDaySelectedStyle</item>
+        <item name="dayTodayStyle">@style/GoogleCalendarDayTodayStyle</item>
+    </style>
+
+    <style name="GoogleCalendarDayStyle" parent="Widget.Material3.MaterialCalendar.Day">
+        <item name="itemTextColor">@color/text_color</item>
+        <item name="itemShapeAppearanceOverlay">@style/ShapeAppearance.Material3.Corner.Full</item>
+    </style>
+
+    <style name="GoogleCalendarDaySelectedStyle" parent="Widget.Material3.MaterialCalendar.Day.Selected">
+        <item name="itemFillColor">@color/primary</item>
+        <item name="itemTextColor">@color/white</item>
+        <item name="itemShapeAppearanceOverlay">@style/ShapeAppearance.Material3.Corner.Full</item>
+    </style>
+
+    <style name="GoogleCalendarDayTodayStyle" parent="Widget.Material3.MaterialCalendar.Day.Today">
+        <item name="itemStrokeColor">@color/primary</item>
+        <item name="itemTextColor">@color/primary</item>
+        <item name="itemShapeAppearanceOverlay">@style/ShapeAppearance.Material3.Corner.Full</item>
+    </style>
+
+    <style name="ShapeAppearance.App.SmallComponent" parent="ShapeAppearance.Material3.SmallComponent">
+        <item name="cornerSize">12dp</item>
+    </style>
+
+    <style name="ShapeAppearance.App.MediumComponent" parent="ShapeAppearance.Material3.MediumComponent">
+        <item name="cornerSize">16dp</item>
+    </style>
+
+    <!-- Shape Appearance for Circular Images -->
+    <style name="ShapeAppearanceOverlay.App.CornerSize50Percent" parent="">
+        <item name="cornerSize">50%</item>
+    </style>
+</resources>
